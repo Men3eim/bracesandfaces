@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap"
     />
     <link rel="stylesheet" href="/styles.css" />
     <script type="application/ld+json">
@@ -89,12 +89,12 @@
       <!-- Promise -->
       <section class="section" aria-labelledby="promise-title">
         <div class="wrap">
-          <div class="approach-head" data-reveal>
+          <div class="statement" data-reveal>
             <p class="label">Our approach</p>
-            <h2 id="promise-title">A smile is part of a face. We plan for both.</h2>
-            <p class="lead">
-              Straight teeth that don’t suit your profile are only half a result. That is the idea behind our name: every plan considers your lips, profile and smile line along with your bite.
-            </p>
+            <h2 id="promise-title" class="statement-text">
+            Straight teeth that don’t suit your profile are <em>only half a result.</em> <span class="inline-pic"><img src="/assets/photos/smile-portrait.webp" alt="" width="1039" height="992" loading="lazy" style="object-position: 60% 45%" /></span>
+            That is the idea behind our name: every plan considers your <em>lips, profile and smile line</em> <span class="inline-pic"><img src="/assets/photos/braces-3d.jpg" alt="" width="600" height="1080" loading="lazy" style="object-position: center" /></span> along with your bite.
+            </h2>
           </div>
 
           <div class="principles" data-reveal>
@@ -115,21 +115,36 @@
       </section>
 
       <!-- Doctor -->
-      <section class="section doctor-section" id="doctor" aria-labelledby="doctor-title">
-        <div class="wrap split" data-reveal>
-          <figure class="split-media">
-            <img src="/assets/photos/doctor.jpg" alt="Dr. Kareem Moustafa Kamel at the dental chair" width="1214" height="1150" loading="lazy" />
-          </figure>
-          <div class="split-copy">
+      <section class="section doctor-feature" id="doctor" aria-labelledby="doctor-title">
+        <div class="wrap">
+          <div class="doctor-intro" data-reveal>
             <p class="label">The doctor</p>
-            <h2 id="doctor-title">Dr. Kareem Moustafa Kamel</h2>
-            <p class="doctor-role">Founder · Orthodontics &amp; dental implants</p>
-            <p class="lead">
-              Dr. Kareem founded Braces &amp; Faces in Smouha to offer orthodontic care that is precise in the chair and patient outside it.
-            </p>
-            <p>
-              Every case is examined, planned and followed up by him personally, from a child’s first check at age seven to adults replacing a missing tooth with an implant. He explains each option in plain language, so you can decide with confidence.
-            </p>
+            <p class="doctor-statement">Every case is examined, planned and followed up <em>by the same doctor,</em> from the first conversation to the final check-up.</p>
+          </div>
+          <div class="doctor-grid" data-reveal>
+            <div class="doctor-name">
+              <h2 id="doctor-title"><em>Dr.</em> <span>Kareem Moustafa Kamel</span></h2>
+              <p class="doctor-role">Founder · Orthodontics &amp; dental implants</p>
+              <div class="doctor-tags">
+                <p class="label">( Focus )</p>
+                <ul>
+                  <li>Braces</li>
+                  <li>Clear aligners</li>
+                  <li>Early orthodontics</li>
+                  <li>Dental implants</li>
+                </ul>
+              </div>
+            </div>
+            <figure class="doctor-portrait">
+              <img src="/assets/photos/doctor.jpg" alt="Dr. Kareem Moustafa Kamel at the dental chair" width="1214" height="1150" loading="lazy" />
+            </figure>
+            <div class="doctor-bio">
+              <p>Dr. Kareem founded Braces &amp; Faces in Smouha to offer orthodontic care that is precise in the chair and patient outside it.</p>
+              <p>From a child’s first check at age seven to adults replacing a missing tooth with an implant, he explains each option in plain language so you can decide with confidence.</p>
+              <a class="round-link" href="/contact" aria-label="Book a consultation with Dr. Kareem">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -139,7 +154,7 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <p class="label">Inside the clinic</p>
-            <h2 id="gallery-title">Calm rooms, modern equipment.</h2>
+            <h2 id="gallery-title">Calm rooms, <em>modern equipment.</em></h2>
           </div>
           <div class="gallery" data-reveal>
             <figure class="g-tall">
@@ -166,7 +181,7 @@
           </figure>
           <div class="split-copy">
             <p class="label">Behind the scenes</p>
-            <h2 id="sterile-title">What happens after you leave the chair.</h2>
+            <h2 id="sterile-title">What happens after you <em>leave the chair.</em></h2>
             <p class="lead">Every instrument goes through the same strict cycle before it reaches the next patient.</p>
             <ol class="cycle">
               <li><strong>Clean</strong><span>Every instrument is washed and scrubbed.</span></li>
@@ -180,7 +195,7 @@
 
       <section class="cta-band" aria-labelledby="cta-title">
         <div class="wrap cta-inner" data-reveal>
-          <h2 id="cta-title">Come and see the clinic.</h2>
+          <h2 id="cta-title">Come and see <em>the clinic.</em></h2>
           <a class="btn btn-solid btn-lg" href="/contact">Book a consultation</a>
         </div>
       </section>
